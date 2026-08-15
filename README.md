@@ -34,7 +34,7 @@ The **React.js frontend** for the Sales Savvy e-commerce platform — a modular,
 
 ## 🏗️ Project Architecture
 
-* The frontend is structured around the backend's modular services:
+The frontend is structured around the backend's modular services:
 
 ​```
 SalesSavvyFrontend/
@@ -46,8 +46,8 @@ SalesSavvyFrontend/
 ├── Order UI
 └── Payment UI
 ​```
-Each module maps to a corresponding backend service, keeping API calls organized and the UI easy to extend.
 
+Each module maps to a corresponding backend service, keeping API calls organized and the UI easy to extend.
 ---
 
 ## ✨ Key Functionalities
