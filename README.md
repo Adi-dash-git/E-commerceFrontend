@@ -37,7 +37,7 @@ The **React.js frontend** for the Sales Savvy e-commerce platform — a modular,
 * The frontend is structured around the backend's modular services:
 
 ​```
-SalesSavvyFrontend
+SalesSavvyFrontend/
 │
 ├── Authentication UI
 ├── User Profile UI
@@ -81,26 +81,6 @@ Each module maps to a corresponding backend service, keeping API calls organized
 * Razorpay checkout integration
 * Payment success/failure handling
 
----
-
-## 📂 Project Structure
-```
-SalesSavvyFrontend/
-│
-├── public/ # Static assets
-├── src/
-│ ├── components/ # Reusable UI components
-│ ├── pages/ # Route-level pages
-│ ├── services/ # Axios API service calls
-│ ├── context/ # Auth/global state (if used)
-│ ├── assets/ # Images, icons, styles
-│ ├── App.jsx
-│ └── main.jsx
-├── index.html
-├── vite.config.js
-├── eslint.config.js
-└── package.json
-```
 ---
 
 ## 🚀 Future Enhancements 🎯
