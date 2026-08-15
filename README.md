@@ -35,6 +35,8 @@ The **React.js frontend** for the Sales Savvy e-commerce platform — a modular,
 ## 🏗️ Project Architecture
 
 * The frontend is structured around the backend's modular services:
+
+​```
 SalesSavvyFrontend
 │
 ├── Authentication UI
@@ -43,6 +45,7 @@ SalesSavvyFrontend
 ├── Cart UI
 ├── Order UI
 └── Payment UI
+​```
 Each module maps to a corresponding backend service, keeping API calls organized and the UI easy to extend.
 
 ---
@@ -81,6 +84,7 @@ Each module maps to a corresponding backend service, keeping API calls organized
 ---
 
 ## 📂 Project Structure
+```
 SalesSavvyFrontend/
 │
 ├── public/ # Static assets
@@ -96,7 +100,7 @@ SalesSavvyFrontend/
 ├── vite.config.js
 ├── eslint.config.js
 └── package.json
-
+```
 ---
 
 ## 🚀 Future Enhancements 🎯
